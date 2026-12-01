@@ -237,3 +237,67 @@ footer { padding: 3.5rem 0 1.5rem; background: #0b0b0d; font-size: .95rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Smoked glass takes its tint from the brass and velvet in the room. */
+:root { --midnight:#151210; --gold:#dfbf8d; --light-gold:#efd2a4; --glass:linear-gradient(115deg,#57473694,#231e1bba); --rim:1px solid #e9d4b53d; --ease:cubic-bezier(.2,.76,.24,1); }
+body { background:radial-gradient(ellipse at 75% 40%,#392a23,transparent 55%),var(--midnight); }
+html { scroll-padding-top:105px; }
+.nav-inner,.hero-foot,.menu-feature,.visit-info,.res-inner,.experience-text,.viewer-bar { background:var(--glass); border:var(--rim); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); box-shadow:inset 0 1px 0 #ffffff0f; }
+.masthead,.masthead[data-solid=true] { top:18px; background:transparent; pointer-events:none; }
+.nav-inner { pointer-events:auto; position:relative; min-height:70px; padding:8px 12px 8px 24px; border-radius:48px; transition:background-color .35s; }
+.masthead[data-solid=true] .nav-inner { background-color:#17130fe8; }
+.brand svg { width:29px; height:35px; }
+.brand span { font-size:1.45rem; }
+.links { gap:clamp(.8rem,1.85vw,2.2rem); }
+.links a { font-size:.89rem; }
+.nav-book,.button { border-radius:50px; }
+.nav-book,.gold { background:linear-gradient(110deg,#f4dcac,#d4af78); color:#261d15; border-color:#ffeccc99; }
+.ghost,.dark-outline { background:#372d2680; backdrop-filter:blur(12px); border-color:#e0c5a464; }
+.hero-photo { opacity:0; transform:scale(1.035); animation:none; transition:opacity 850ms var(--ease), transform 2s var(--ease); }
+.hero-photo[data-visible=true] { opacity:1; transform:none; }
+.hero-shade { background:linear-gradient(90deg,#110e0cef,#15110db0 33%,#18110d1a 70%),linear-gradient(0deg,#100d0bdd,transparent 30%,transparent 80%,#100d0b55); }
+.hero-content { padding-block:8.8rem 9rem; }
+.hero h1 { font-size:clamp(5.6rem,9vw,10rem); line-height:.88; }
+.location-line,.venue-detail small,.frame-caption span { text-transform:uppercase; letter-spacing:.18em; font-size:.66rem; font-weight:600; color:var(--light-gold); }
+.location-line { display:flex; align-items:center; gap:12px; margin:0 0 1.5rem; }
+.location-line span { font-size:1rem; }
+.hero-copy { max-width:38ch; margin:1.6rem 0; }
+.hero-foot { bottom:24px; border-radius:20px; align-items:center; justify-content:flex-start; gap:clamp(20px,5vw,90px); padding:14px 24px; }
+.venue-detail { display:flex; align-items:center; gap:14px; font:1.28rem/1.25 var(--serif); }
+.venue-detail svg { width:22px; color:var(--gold); stroke-width:1.3; }
+.venue-detail small { display:block; font-family:var(--sans); margin-bottom:4px; }
+.frames { margin-left:auto; }
+.frame-caption strong { font-size:1.28rem; }
+.experience-text,.res-inner,.visit-info { border-radius:24px; padding:clamp(1.6rem,4vw,4.5rem); }
+.experience { gap:clamp(2rem,5vw,7rem); }
+.menu-section,.reservation { background:radial-gradient(ellipse at 20% 20%,#503a2c,transparent 75%),#211b19; color:var(--ivory); color-scheme:dark; }
+.menu-feature { border-radius:18px; overflow:hidden; }
+.menu-caption { margin:0; padding:1.4rem 1.6rem; }
+.menu-caption p,.image-note { color:var(--muted); }
+.gallery-tile { border:var(--rim); border-radius:16px; }
+.gallery-tile span,.viewer-bar { border:var(--rim); border-radius:30px; padding:5px 14px; background:#211a16a6; backdrop-filter:blur(14px); }
+.viewer-bar { justify-self:center; }
+.reservation { background:linear-gradient(#17121080,#17121099),url('/images/concept-lounge.webp') center/cover; }
+.res-inner { background-color:#16120ec4; }
+footer { border-top:var(--rim); background:#17130feb; }
+@media (hover:hover) { .button:hover,.nav-book:hover { transform:translateY(-2px); } .venue-detail:hover { color:var(--gold); } }
+@media (prefers-reduced-motion:no-preference) { .arrive { animation-duration:.82s; animation-timing-function:var(--ease); } .links.open { animation:enter .24s var(--ease); } }
+@media(max-width:900px){ .links { top:calc(100% + 8px); border-radius:20px; border:var(--rim); background:#211b18fa; } }
+@media(max-width:700px){
+ .masthead { top:10px; } .nav-inner { width:calc(100% - 24px); min-height:62px; padding:6px 8px 6px 15px; } .brand span { font-size:1.15rem; } .brand svg { width:25px; }
+ .hero-content { padding-block:7.5rem 8rem; } .hero h1 { font-size:clamp(4.6rem,17vw,6.5rem); } .hero-copy { max-width:31ch; }
+ .hero-foot { padding:12px; border-radius:15px; bottom:15px; gap:6px; } .venue-detail { font-size:1rem; gap:7px; } .venue-detail svg { width:16px; }
+ .kitchen-detail { display:none; } .frame-caption { margin-right:4px; } .frame-caption strong { font-size:1rem; } .frame-caption span,.venue-detail small { font-size:.55rem; } .icon { width:40px; height:44px; }
+ .menu-feature:nth-child(2) { width:100%; } .hero-shade { background:linear-gradient(90deg,#110e0cd9,#110e0c44),linear-gradient(0deg,#100d0bb0,transparent 55%); }
+}
+@media(max-width:375px){ .hero-foot .venue-detail svg { display:none; } .hero-foot { padding-inline:8px; } .hero .actions { gap:6px; } }
+.mobile-book { display:none; }
+@media(max-width:900px){
+ .mobile-book { display:inline-flex; } .desktop-book { display:none; }
+ .links a { width:100%; padding-inline:10px; border-radius:8px; }
+ .links a[aria-current] { background:#daba8620; }
+ .links a::after { display:none; }
+ .links a[aria-current]::before { content:'◆'; margin-right:.5rem; font-size:.6em; }
+ .menu-toggle,.frames .icon,.viewer .icon { width:44px; min-height:44px; }
+ .venue-detail { min-height:44px; }
+}

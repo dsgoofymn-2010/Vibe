@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { CalendarDays, Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import Brand from "./Brand";
 import { sections } from "../lib/venue";
 
@@ -63,13 +63,14 @@ export default function Header() {
       onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}>
       <div className="nav-inner wrap">
         <Brand onNavigate={() => setOpen(false)} />
+        <a className="nav-book mobile-book" href="#reservations" onClick={() => setOpen(false)}>Reserve a Table</a>
         <button type="button" className="menu-toggle icon" ref={toggle}
           aria-label={open ? "Close navigation" : "Open navigation"} aria-controls="main-nav"
           aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X /> : <Menu />}
         </button>
         <nav aria-label="Main navigation" id="main-nav" className={open ? "links open" : "links"}>
-          {sections.map(name => {
+          {sections.filter(name => name !== "Home").map(name => {
             const id = name.toLowerCase();
             return <a key={id} href={"#" + id} aria-current={active === id ? "location" : undefined}
               onClick={() => {
@@ -78,8 +79,8 @@ export default function Header() {
               }}>{name}</a>;
           })}
         </nav>
-        <a className="nav-book" href="#reservations" onClick={() => setOpen(false)}>
-          <CalendarDays size={16} />Reserve a Table
+        <a className="nav-book desktop-book" href="#reservations" onClick={() => setOpen(false)}>
+          Reserve a Table <ArrowUpRight size={16} />
         </a>
       </div>
     </header>

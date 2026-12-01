@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" fill="none">
+ <defs><linearGradient id="silk" x1="0" y1="0" x2="1" y2=".3" gradientUnits="objectBoundingBox"><stop stop-color="#b67943"/><stop offset=".33" stop-color="#f3ce87"/><stop offset=".58" stop-color="#bc8847"/><stop offset=".83" stop-color="#f5dda5"/><stop offset="1" stop-color="#a86d38"/></linearGradient></defs>
+ <g transform="rotate(23 720 400)" stroke="url(#silk)"><path stroke-width="92" d="M-150 940V400a520 520 0 0 1 1040 0v600"/><path stroke-width="44" d="M-48 940V400a418 418 0 0 1 836 0v600"/><path stroke-width="16" d="M14 940V400a356 356 0 0 1 712 0v600"/></g>
+</svg>

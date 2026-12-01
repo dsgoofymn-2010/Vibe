@@ -3,6 +3,7 @@ import Brand from "../components/Brand";
 import Header from "../components/Header";
 import Hero from "../components/Hero";
 import Gallery from "../components/Gallery";
+import MenuBook from "../components/MenuBook";
 import Photograph from "../components/Photo";
 import Reveal from "../components/Reveal";
 import { photos, sections, useLocalPhotos, venue } from "../lib/venue";
@@ -26,36 +27,6 @@ function Experience() {
         <p data-reveal>Gold light traces the ceiling. Black and white stretch across the floor. Pull up a chair at the bar or slip into an upholstered booth as the room turns from amber to plum.</p>
         <p data-reveal>Start with a cocktail. Stay for dinner and the first notes of live music.</p>
         <a href="#menu" className="text-link" data-reveal>Explore the kitchen &amp; bar</a>
-      </div>
-    </section>
-  );
-}
-
-const categories = [
-  { title: "Kitchen", photo: photos[2], copy: "Italian, Continental and bar food.", size: "53vw" },
-  { title: "Cocktails & Bar", photo: photos[3], copy: "Cocktails, spirits and beverages.", size: "37vw" }
-];
-
-function MenuPreview() {
-  return (
-    <section className="menu-section" id="menu" aria-labelledby="menu-title" tabIndex={-1}>
-      <div className="section wrap">
-        <div className="section-intro" data-reveal>
-          <h2 id="menu-title">Food &amp; cocktails.</h2>
-          <a className="button dark-outline" href={venue.menu}>View Menu</a>
-        </div>
-        <div className="menu-grid">
-          {categories.map(category => (
-            <a className="menu-feature" href={venue.menu} key={category.title}
-              aria-label={category.title + " — view the published menu on Zomato"} data-reveal>
-              <div className="menu-img">
-                <Photograph photo={category.photo} sizes={"(max-width: 700px) 90vw, " + category.size} />
-              </div>
-              <div className="menu-caption"><h3>{category.title}</h3><p>{category.copy}</p></div>
-            </a>
-          ))}
-        </div>
-        <p className="image-note">Illustrative imagery. Explore the current food and drinks menus on Zomato.</p>
       </div>
     </section>
   );
@@ -140,7 +111,7 @@ export default function Home() {
       <a className="skip" href="#main-content">Skip to main content</a>
       <Header />
       <main id="main-content" tabIndex={-1}>
-        <Hero /><Experience /><MenuPreview /><Nightlife /><Gallery /><Reservations /><Visit />
+        <Hero /><Experience /><MenuBook /><Nightlife /><Gallery /><div className="guest-desk"><Reservations /><Visit /></div>
       </main>
       <Footer />
       <Reveal />
