@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "id": 5863513,
+    "src": "https://images.pexels.com/photos/5863513/pexels-photo-5863513.jpeg",
+    "width": 5328,
+    "height": 3373,
+    "credit": "Rachel Claire",
+    "alt": "Low lounge seating beneath stone arches in a dimly lit bar.",
+    "source": "https://www.pexels.com/photo/interior-design-of-a-bar-and-restaurant-5863513/"
+  },
+  "lounge": {
+    "id": 36669308,
+    "src": "https://images.pexels.com/photos/36669308/pexels-photo-36669308/free-photo-of-elegant-lounge-bar-with-ambient-lighting.jpeg",
+    "width": 5152,
+    "height": 7728,
+    "credit": "Cihad YILDIZ",
+    "alt": "Softly glowing lamps and intimate seating in a lounge.",
+    "source": "https://www.pexels.com/photo/elegant-lounge-bar-with-ambient-lighting-36669308/"
+  },
+  "kitchen": {
+    "id": 37439454,
+    "src": "https://images.pexels.com/photos/37439454/pexels-photo-37439454/free-photo-of-gourmet-pasta-dish-with-vegetables-on-a-table.jpeg",
+    "width": 4000,
+    "height": 3000,
+    "credit": "Ionut Vlad",
+    "alt": "A plate of pasta, vegetables and herbs against a dark table.",
+    "source": "https://www.pexels.com/photo/gourmet-pasta-dish-with-vegetables-on-a-table-37439454/"
+  },
+  "cocktail": {
+    "id": 3092967,
+    "src": "https://images.pexels.com/photos/3092967/pexels-photo-3092967.jpeg",
+    "width": 6960,
+    "height": 4640,
+    "credit": "Luis Quintero",
+    "alt": "A stemmed cocktail glass with orange peel on a bar counter.",
+    "source": "https://www.pexels.com/photo/martini-glass-3092967/"
+  },
+  "music": {
+    "id": 2111016,
+    "src": "https://images.pexels.com/photos/2111016/pexels-photo-2111016.jpeg",
+    "width": 5616,
+    "height": 3744,
+    "credit": "Francesco Paggiaro",
+    "alt": "A DJ’s hands adjust a mixing console under coloured club lights.",
+    "source": "https://www.pexels.com/photo/person-playing-dj-mixer-2111016/"
+  }
+}
