@@ -10,7 +10,7 @@ Use Node.js 22 or newer. The presentation package includes the built `out/` dire
 node scripts/preview.mjs
 ```
 
-Open **http://127.0.0.1:4173** on the presentation computer. Press Ctrl+C to stop the server. The gallery, mobile navigation and bundled artwork work without an internet connection. Zomato, Google Maps, the Menefides link and online stock photographs require internet access. Calling uses the device’s phone handler.
+Open **http://127.0.0.1:4173** on the presentation computer. Press Ctrl+C to stop the server. All images, the gallery and mobile navigation work offline. Zomato, Google Maps and the Menefides link require internet access. Calling uses the device’s phone handler.
 
 ## Develop and check
 
@@ -37,7 +37,7 @@ npm run preview
 3. Update dimensions, alt text, photographer and source in `data/photos.json`. Update the gallery credits, captions and local artwork fallback to match the new rights and subjects.
 4. Set `NEXT_PUBLIC_LOCAL_PHOTOS=1` in `.env.local`, rebuild and inspect the wide and mobile crops. To prepare licensed stock variants on a connected computer, use `node scripts/prepare-photos.mjs` in place of step 2.
 
-The default build requests the licensed Pexels photos as they enter view. Each slot displays a bundled concept illustration until its photograph is available. No venue-listing photographs are bundled.
+The default build serves the five original WebP illustrations from `public/images/` in every section and gallery view. The hero has three responsive sizes. Optional JPEG replacements are also served locally.
 
 The visible independent-concept notice and root `noindex, nofollow` metadata must stay in place until management approves official use. Reservations and menu details link to Zomato. The demo collects no bookings or guest information.
 

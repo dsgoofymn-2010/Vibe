@@ -25,8 +25,6 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 section:focus, main:focus { outline: 0; }
 img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .photo-frame { position: relative; width: 100%; height: 100%; }
-.stock-photo { position: absolute; inset: 0; opacity: 0; transition: opacity .3s ease; }
-.stock-photo[data-loaded="true"] { opacity: 1; }
 svg { flex-shrink: 0; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 {

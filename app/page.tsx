@@ -5,7 +5,7 @@ import Hero from "../components/Hero";
 import Gallery from "../components/Gallery";
 import Photograph from "../components/Photo";
 import Reveal from "../components/Reveal";
-import { photos, sections, venue } from "../lib/venue";
+import { photos, sections, useLocalPhotos, venue } from "../lib/venue";
 
 function Address() {
   return (
@@ -122,8 +122,8 @@ function Footer() {
         </div>
         <details className="photo-credits">
           <summary>Image credits</summary>
-          <p>Illustrative photography under the <a href="https://www.pexels.com/license/">Pexels License</a>. Original AI-generated concept artwork is shown while photographs are loading or unavailable.</p>
-          <ul>{photos.map(item => <li key={item.key}>{item.title} · <a href={item.source}>{item.credit}</a></li>)}</ul>
+          <p>The lounge, kitchen, cocktail and music illustrations were created with AI for this Menefides concept. They interpret the venue’s atmosphere.</p>
+          {useLocalPhotos && <ul>{photos.map(item => <li key={item.key}>{item.title} · <a href={item.source}>{item.credit}</a></li>)}</ul>}
         </details>
         <div className="credits">
           <small>Independent website concept — Not the official website.</small>

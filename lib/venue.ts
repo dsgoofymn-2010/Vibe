@@ -19,7 +19,4 @@ export const photos = [
 
 export type Photo = (typeof photos)[number];
 
-export function photoUrl(photo: Photo, width: number) {
-  if (process.env.NEXT_PUBLIC_LOCAL_PHOTOS === "1") return `/images/${photo.key}-${width}.jpg`;
-  return `${photo.src}?auto=compress&cs=tinysrgb&fm=jpg&w=${width}&q=81`;
-}
+export const useLocalPhotos = process.env.NEXT_PUBLIC_LOCAL_PHOTOS === "1";
