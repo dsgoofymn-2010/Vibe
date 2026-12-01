@@ -4,12 +4,21 @@ An independent website concept for **The Vibe Restobar** (T. Nagar, Chennai), cr
 
 > **Status:** Independent concept/demo. Not the official website. The site includes `noindex, nofollow` metadata and visible concept notices until management approves official use.
 
+## Screenshots
+
+| Desktop | Mobile |
+|---|---|
+| ![The Vibe Restobar desktop hero screenshot](docs/screenshots/hero.jpg) | ![The Vibe Restobar mobile screenshot](docs/screenshots/mobile.jpg) |
+
+![The Vibe Restobar full page preview](docs/screenshots/preview.jpg)
+
 ## What's in this repository
 
 | Path | Description |
 |---|---|
 | `The-Vibe-Menefides-Client-Preview.zip` | Full project package: Next.js source, assets, scripts, and built static export (`out/`). |
 | `the-vibe-presentation.zip` | Lightweight static presentation snapshot (prebuilt HTML/CSS/JS/images). |
+| `docs/screenshots/` | README preview screenshots captured from the built site. |
 | `the-vibe/`, `the-vibe copy/` | Empty directory entries present in the repository tree. |
 
 ## Quick preview (recommended)
