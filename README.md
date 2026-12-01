@@ -10,8 +10,6 @@ An independent website concept for **The Vibe Restobar** (T. Nagar, Chennai), cr
 |---|---|
 | ![The Vibe Restobar desktop hero screenshot](docs/screenshots/hero.jpg) | ![The Vibe Restobar mobile screenshot](docs/screenshots/mobile.jpg) |
 
-![The Vibe Restobar full page preview](docs/screenshots/preview.jpg)
-
 ## What's in this repository
 
 | Path | Description |
