@@ -2,6 +2,12 @@
 
 An independent website concept by **Menefides**, founded by Dhanancheyan, for The Vibe’s management in T. Nagar, Chennai. The single-page experience uses Next.js App Router, TypeScript, Tailwind CSS, Lucide and CSS motion. The production build exports static files.
 
+## Deploy to Vercel
+
+From this directory (the one containing `vercel.json` and `package.json`), run `npx vercel` to sign in, link a project and create a preview deployment. Use `.` when asked for the code directory. After reviewing the preview, run `npx vercel --prod` to publish it.
+
+For Git-based deployment, import the repository containing this frontend's source. Select the directory containing `vercel.json` as the Root Directory. The configuration selects static hosting, installs locked dependencies with `npm ci`, builds with `npm run build`, and publishes `out/`. No environment variables are required for the included artwork.
+
 ## Present the website
 
 Use Node.js 22 or newer. The presentation package includes the built `out/` directory and a dependency-free preview server. From the extracted package run:
