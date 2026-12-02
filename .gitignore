@@ -1,0 +1,13 @@
+node_modules/
+/.next/
+/out/
+/next-env.d.ts
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
+
+# Legacy nested checkouts from before the app moved to the repository root.
+/the-vibe/
+/the-vibe copy/
